@@ -159,6 +159,8 @@ jobs:
           else
             uv sync --frozen --no-build --no-dev --group test
           fi
+          # The wheel test builds with the locked uv and --offline; put the build backend into a cold cache first.
+          .venv/bin/uv build --quiet --wheel --out-dir "$RUNNER_TEMP/backend-warmup"
       - name: Unit and integration tests (unit first, 4 workers, stop at the first failure)
         env:
           UV_NO_SYNC: "1" # use the test group just installed
