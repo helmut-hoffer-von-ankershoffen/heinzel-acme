@@ -3,7 +3,7 @@ name = "heinzel-acme"
 version = "0.5.1"
 description = "ACME, a made-up company: the root layer of the reference company."
 readme = "README.md"
-authors = [{ name = "Helmut Hoffer von Ankershoffen", email = "helmuthva@gmail.com" }]
+authors = [{ name = "Helmut Hoffer von Ankershoffen", email = "1826050+helmut-hoffer-von-ankershoffen@users.noreply.github.com" }]
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"

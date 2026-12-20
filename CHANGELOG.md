@@ -13,6 +13,7 @@ All notable changes to this plugin, newest first. Versions follow [Semantic Vers
 - MacOS jobs on the owner's Tart VM runners ([#49](https://github.com/helmut-hoffer-von-ankershoffen/heinzel-acme/pull/49)) ([b15aa54](https://github.com/helmut-hoffer-von-ankershoffen/heinzel-acme/commit/b15aa54a1bce39f1dc5556e957e56e2ca8a99234))
 - Bump the actions group across 1 directory with 5 updates ([#50](https://github.com/helmut-hoffer-von-ankershoffen/heinzel-acme/pull/50)) ([2177dd6](https://github.com/helmut-hoffer-von-ankershoffen/heinzel-acme/commit/2177dd656dec8129eb25ceea41eee52ad9c2da1e))
 - Update packaging and lock frozen CI helpers ([#51](https://github.com/helmut-hoffer-von-ankershoffen/heinzel-acme/pull/51)) ([b2b1531](https://github.com/helmut-hoffer-von-ankershoffen/heinzel-acme/commit/b2b1531ff819893ef0edc8663bb949d063d7f227))
+- **ci:** Warm the build backend before coverage ([#53](https://github.com/helmut-hoffer-von-ankershoffen/heinzel-acme/pull/53)) ([5b31c58](https://github.com/helmut-hoffer-von-ankershoffen/heinzel-acme/commit/5b31c58d08ffb42b49d8e74a9617482c942257b2))
 
 ## [0.5.0](https://github.com/helmut-hoffer-von-ankershoffen/heinzel-acme/releases/tag/v0.5.0) - 2026-11-15
 
