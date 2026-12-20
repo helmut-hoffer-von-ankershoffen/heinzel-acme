@@ -189,6 +189,8 @@ jobs:
           save-cache: ${{ github.ref == 'refs/heads/main' }} # pull requests reuse main's cache
           python-version: "3.14"
       - run: uv sync --frozen --no-build --no-dev --group test # UV_FROZEN: exactly the lockfile
+      - name: Warm the build backend for the offline wheel test
+        run: .venv/bin/uv build --quiet --wheel --out-dir "$RUNNER_TEMP/backend-warmup"
       - run: make test
       - name: Record the total for the Coverage floor job
         if: ${{ !cancelled() }} # after make test's own threshold failed too, so the floor names the measured total
